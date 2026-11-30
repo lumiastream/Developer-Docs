@@ -58,6 +58,8 @@ Whichever Lumia started last on your account is the active one. The others pause
 
 [Control Room](https://lumiastream.com/dashboard/controlroom) works with the container from any browser, for commands, chat and events.
 
+To react to your stream in your smart home, add the [Home Assistant integration](/docs/home-server/home-assistant).
+
 ## Settings
 
 | Variable | Default | Purpose |
