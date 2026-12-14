@@ -274,6 +274,7 @@ Plugins execute in an isolated **Node.js** process (no browser DOM). Use Node-co
 - `npm run build` – compile the SDK to the `dist` folder.
 - `npm run lint` – type-check the source without emitting output.
 - `npm run package-docs` – rebuild the GPT knowledge pack in `gpt-knowledge/lumia-plugin-sdk-docs`.
+- `npm run build:chatgpt-plugin` – build the Lumia Stream ChatGPT plugin ZIP in `chatgpt-plugin/dist` (plugin knowledge pack plus the overlay and custom-code docs from `@lumiastream/lumia-types`).
 - `npm run sync:developer-docs` – sync core SDK docs and generated example pages into `../Developer-Docs/docs/plugin-sdk` (no manual copy/paste).
 - `npm run sync:skills` – refresh Codex skill docs snapshot, Claude skill docs snapshot, and Cursor rules together.
 - `npm run validate:skills` – validate Codex skill + Claude skill + Copilot instructions + Gemini instructions + Cursor rule version alignment.
