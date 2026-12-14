@@ -7,7 +7,7 @@ description: Every alert Lumia emits for Kick.
 
 # Kick alerts
 
-14 alerts available. Each page documents the message template, payload fields, and example scenarios.
+16 alerts available. Each page documents the message template, payload fields, and example scenarios.
 
 | Alert | Description |
 | --- | --- |
@@ -22,6 +22,8 @@ description: Every alert Lumia emits for Kick.
 | [Session Gift Subscriptions](./session-gift-subscriptions.mdx) | reached `{{total}}` gift subscriptions |
 | [Session Kicks](./session-kicks.mdx) | reached `{{total}}` kicks |
 | [Session Subs](./session-subs.mdx) | reached `{{total}}` subscribers |
+| [Stream Live](./stream-live.mdx) | - |
+| [Stream Offline](./stream-offline.mdx) | - |
 | [Subscriber](./subscriber.mdx) | subscribed with a `{{tier}}` sub |
 | [Subscription Gift](./subscription-gift.mdx) | gifted `{{giftAmount}}` `{{tier}}` subs to `{{recipients}}` |
 | [Unbanned](./unbanned.mdx) | unbanned |

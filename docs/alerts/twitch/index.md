@@ -7,7 +7,7 @@ description: Every alert Lumia emits for Twitch.
 
 # Twitch alerts
 
-53 alerts available. Each page documents the message template, payload fields, and example scenarios.
+54 alerts available. Each page documents the message template, payload fields, and example scenarios.
 
 | Alert | Description |
 | --- | --- |
@@ -28,6 +28,7 @@ description: Every alert Lumia emits for Twitch.
 | [Extension](./extension.mdx) | redeemed `{{command}}` for `{{amount}}` `{{amount_type}}` |
 | [First Chatter](./first-chatter.mdx) | was the first chatter |
 | [Follower](./follower.mdx) | became a follower |
+| [Gifted Drops](./gifted-drops.mdx) | gifted Drops to `{{recipient_count}}` viewers |
 | [Gift Subscription](./gift-subscription.mdx) | gifted `{{giftAmount}}` `{{tier}}` subs to `{{recipients}}` |
 | [Goal Ended](./goal-ended.mdx) | Goal `{{goal_description}}` ended at amount `{{goal_amount}}` with a target of `{{goal_target_amount}}` |
 | [Goal Progressed](./goal-progressed.mdx) | Goal `{{goal_description}}` progressed to `{{goal_amount}}` with a target of `{{goal_target_amount}}` |

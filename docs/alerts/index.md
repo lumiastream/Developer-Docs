@@ -14,9 +14,9 @@ Browse by platform below, or open the [Alert Explorer](/docs/display-variables#a
 
 | Platform | Alerts |
 | --- | --- |
-| [Twitch](./twitch/index.md) | 53 |
+| [Twitch](./twitch/index.md) | 54 |
 | [YouTube](./youtube/index.md) | 19 |
-| [Kick](./kick/index.md) | 14 |
+| [Kick](./kick/index.md) | 16 |
 | [Facebook](./facebook/index.md) | 11 |
 | [TikTok](./tiktok/index.md) | 20 |
 | [Lumia](./lumiastream/index.md) | 21 |
@@ -44,5 +44,6 @@ Browse by platform below, or open the [Alert Explorer](/docs/display-variables#a
 | [Crowd Control](./crowdcontrol/index.md) | 1 |
 | [Twitter](./twitter/index.md) | 3 |
 | [Squarespace](./squarespace/index.md) | 1 |
+| [Mattersensors](./mattersensors/index.md) | 6 |
 | [Vtubestudio](./vtubestudio/index.md) | 7 |
 | [Meld](./meld/index.md) | 6 |

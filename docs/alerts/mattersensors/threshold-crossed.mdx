@@ -1,0 +1,67 @@
+---
+sidebar_position: 6
+id: alert-mattersensors-threshold-crossed
+title: Threshold Crossed
+description: Mattersensors Threshold Crossed alert payload reference.
+---
+
+# Threshold Crossed
+
+- **Alert key:** `mattersensors-thresholdCrossed`
+- **Source:** Mattersensors
+
+## Default message template
+
+```text
+{{device}} {{reading}} went {{direction}} {{threshold}}{{unit}}: {{value}}{{unit}}
+```
+
+## Template variables
+
+Use any of these in alert text, TTS, or chat templates. The same names appear under `data.extraSettings.*` when you subscribe via `Overlay.on('alert')`.
+
+| Template variable | Overlay payload field | Description |
+| --- | --- | --- |
+| `{{device}}` | `data.extraSettings.device` | No description available yet. |
+| `{{reading}}` | `data.extraSettings.reading` | No description available yet. |
+| `{{value}}` | `data.extraSettings.value` | Value sent |
+| `{{unit}}` | `data.extraSettings.unit` | No description available yet. |
+| `{{direction}}` | `data.extraSettings.direction` | No description available yet. |
+| `{{threshold}}` | `data.extraSettings.threshold` | No description available yet. |
+
+## Example payloads
+
+Each scenario below mirrors what Lumia emits in `Overlay.on('alert', (data) => …)`.
+
+### Temperature above 30
+
+```json
+{
+  "alert": "mattersensors-thresholdCrossed",
+  "dynamic": {
+    "value": 31
+  },
+  "extraSettings": {
+    "device": "Office Temp",
+    "reading": "temperature",
+    "value": 31,
+    "unit": "°C",
+    "direction": "above",
+    "threshold": 30
+  }
+}
+```
+
+## Variation conditions
+
+Dimensions you can branch on when configuring alert variations:
+
+- `RANDOM`
+- `GREATER_NUMBER` - Value is greater than or equal to
+- `LESS_NUMBER` - Value is less than or equal to
+- `EQUAL_VARIABLE`
+
+## Related
+
+- [Alert Explorer](/docs/display-variables#alert-explorer) - live preview of every alert
+- [Overlay Type Definitions](/docs/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type
