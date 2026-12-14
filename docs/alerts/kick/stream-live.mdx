@@ -1,0 +1,40 @@
+---
+sidebar_position: 12
+id: alert-kick-stream-live
+title: Stream Live
+description: Kick Stream Live alert payload reference.
+---
+
+# Stream Live
+
+- **Alert key:** `kick-streamLive`
+- **Source:** Kick
+
+## Default message template
+
+```text
+Kick Stream is now live
+```
+
+## Template variables
+
+Use any of these in alert text, TTS, or chat templates. The same names appear under `data.extraSettings.*` when you subscribe via `Overlay.on('alert')`.
+
+| Template variable | Overlay payload field | Description |
+| --- | --- | --- |
+| `{{value}}` | `data.extraSettings.value` | Value sent |
+| `{{title}}` | `data.extraSettings.title` | The title of the Twitch Redemption that was redeemed |
+| `{{started_at}}` | `data.extraSettings.started_at` | ISO String of the time this alert was triggered |
+| `{{username}}` | `data.extraSettings.username` | The username of the sender |
+
+## Variation conditions
+
+Dimensions you can branch on when configuring alert variations:
+
+- `RANDOM`
+- `EQUAL_VARIABLE`
+
+## Related
+
+- [Alert Explorer](/docs/display-variables#alert-explorer) - live preview of every alert
+- [Overlay Type Definitions](/docs/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type

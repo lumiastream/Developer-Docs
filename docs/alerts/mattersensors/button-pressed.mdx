@@ -1,0 +1,73 @@
+---
+sidebar_position: 1
+id: alert-mattersensors-button-pressed
+title: Button Pressed
+description: Mattersensors Button Pressed alert payload reference.
+---
+
+# Button Pressed
+
+- **Alert key:** `mattersensors-buttonPressed`
+- **Source:** Mattersensors
+
+## Default message template
+
+```text
+{{device}} button: {{press}}
+```
+
+## Template variables
+
+Use any of these in alert text, TTS, or chat templates. The same names appear under `data.extraSettings.*` when you subscribe via `Overlay.on('alert')`.
+
+| Template variable | Overlay payload field | Description |
+| --- | --- | --- |
+| `{{device}}` | `data.extraSettings.device` | No description available yet. |
+| `{{press}}` | `data.extraSettings.press` | No description available yet. |
+
+## Example payloads
+
+Each scenario below mirrors what Lumia emits in `Overlay.on('alert', (data) => …)`.
+
+### Single press
+
+```json
+{
+  "alert": "mattersensors-buttonPressed",
+  "dynamic": {
+    "value": "single"
+  },
+  "extraSettings": {
+    "device": "Desk Button",
+    "press": "single"
+  }
+}
+```
+
+### Long press
+
+```json
+{
+  "alert": "mattersensors-buttonPressed",
+  "dynamic": {
+    "value": "long"
+  },
+  "extraSettings": {
+    "device": "Desk Button",
+    "press": "long"
+  }
+}
+```
+
+## Variation conditions
+
+Dimensions you can branch on when configuring alert variations:
+
+- `RANDOM`
+- `EQUAL_SELECTION` - Press is equal to
+- `EQUAL_VARIABLE`
+
+## Related
+
+- [Alert Explorer](/docs/display-variables#alert-explorer) - live preview of every alert
+- [Overlay Type Definitions](/docs/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type
