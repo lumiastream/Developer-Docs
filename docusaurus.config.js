@@ -30,6 +30,10 @@ const darkCodeTheme = themes.dracula;
               from: ["/docs/chatbot/mod-management"],
             },
             {
+              to: "/docs/plugin-sdk/ai-assistants",
+              from: ["/docs/plugin-sdk/lumia-plugin-gpt"],
+            },
+            {
               to: "/docs/variables",
               from: ["/variables"],
             },
