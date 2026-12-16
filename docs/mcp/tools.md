@@ -116,7 +116,7 @@ Simulates a platform alert, so you can test overlays without waiting for a real 
 | `name` **Required** | string | The alert type, e.g. `twitch-follower`, `youtube-superchat`, `kofi-donation`. |
 | `extraSettings` | object | Variables for the alert variation and TTS, e.g. `{ "username": "lumia", "bits": 1000 }`. |
 
-Every alert's payload shape is documented in the [Alerts reference](/docs/alerts).
+Every alert's payload shape is documented in the [Alerts reference](/alerts).
 
 ### `manage_chatbot_command`
 
@@ -206,7 +206,7 @@ Requires the platform to be connected and the Lumia chat bot to be enabled.
 | `voice` | string | A voice id from `get_settings` (`voices` section), e.g. `Brian`. |
 | `volume` | number | 0-100. **Windows only.** |
 
-Speaks through Lumia's TTS engine on your machine. See the [TTS docs](/docs/tts) for voices and queue behavior.
+Speaks through Lumia's TTS engine on your machine. See the [TTS docs](/tts) for voices and queue behavior.
 
 ### `shoutout`
 

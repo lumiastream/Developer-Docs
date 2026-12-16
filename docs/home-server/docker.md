@@ -50,7 +50,7 @@ Run these with `docker exec lumia lumia <command>`, or from the Unraid container
 | `lumia login` | Signs in with a code on another device |
 | `lumia logout` | Signs out |
 
-`GET /api/status` and `GET /api/logs?limit=N` return the same data over the [REST API](/docs/rest/quickstart) with your token.
+`GET /api/status` and `GET /api/logs?limit=N` return the same data over the [REST API](/rest/quickstart) with your token.
 
 ## One account, one active Lumia
 
@@ -58,7 +58,7 @@ Whichever Lumia started last on your account is the active one. The others pause
 
 [Control Room](https://lumiastream.com/dashboard/controlroom) works with the container from any browser, for commands, chat and events.
 
-To react to your stream in your smart home, add the [Home Assistant integration](/docs/home-server/home-assistant).
+To react to your stream in your smart home, add the [Home Assistant integration](/home-server/home-assistant).
 
 ## Settings
 

@@ -259,8 +259,8 @@ function renderAlertPage({ alertKey, config, platform, sidebarPosition }) {
 		[
 			'## Related',
 			'',
-			'- [Alert Explorer](/docs/display-variables#alert-explorer) - live preview of every alert',
-			'- [Overlay Type Definitions](/docs/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type',
+			'- [Alert Explorer](/display-variables#alert-explorer) - live preview of every alert',
+			'- [Overlay Type Definitions](/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type',
 		].join('\n'),
 	);
 
@@ -311,7 +311,7 @@ function renderRootIndex(platformGroups) {
 		'',
 		'Lumia emits one alert per recognised event from every connected integration. Each alert carries a default message template, a typed payload, and a list of template variables you can use in alert text or read directly from `Overlay.on(\'alert\', (data) => …)`.',
 		'',
-		'Browse by platform below, or open the [Alert Explorer](/docs/display-variables#alert-explorer) for a live, searchable preview.',
+		'Browse by platform below, or open the [Alert Explorer](/display-variables#alert-explorer) for a live, searchable preview.',
 		'',
 		'| Platform | Alerts |',
 		'| --- | --- |',

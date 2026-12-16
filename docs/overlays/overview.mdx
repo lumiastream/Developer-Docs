@@ -18,8 +18,8 @@ This section is the reference for everything overlay-related.
 
 ## Sections
 
-- **[Chat triggers](/docs/overlays/chat-triggers)** - how overlays subscribe to chatbot commands via `useChatCommandTrigger`, with the canonical wiring pattern.
-- **[Label & goal presets](/docs/overlays/label-and-goal-presets)** - the `module.config.json` surface that drives the UI's variable picker.
+- **[Chat triggers](/overlays/chat-triggers)** - how overlays subscribe to chatbot commands via `useChatCommandTrigger`, with the canonical wiring pattern.
+- **[Label & goal presets](/overlays/label-and-goal-presets)** - the `module.config.json` surface that drives the UI's variable picker.
 
 ## How overlays read data
 
@@ -27,9 +27,9 @@ Three primary surfaces:
 
 | Surface | What it gives the overlay |
 | --- | --- |
-| **Display variables** | Resolved values that update in near-realtime over the WebSocket: `LATEST_SUB`, `RECENT_TIPS`, etc. See the [Variables overview](/docs/variables). |
+| **Display variables** | Resolved values that update in near-realtime over the WebSocket: `LATEST_SUB`, `RECENT_TIPS`, etc. See the [Variables overview](/variables). |
 | **Event subscriptions** | Direct event delivery - every alert / chat / channel-points event hits a subscribable bus. Used for animated alerts and HFX timing. |
-| **Chat triggers** | Overlay subscribes to a named chatbot command via `useChatCommandTrigger`. Whenever that command fires, the overlay receives a payload and can run an animation, swap state, etc. See [Chat triggers](/docs/overlays/chat-triggers). |
+| **Chat triggers** | Overlay subscribes to a named chatbot command via `useChatCommandTrigger`. Whenever that command fires, the overlay receives a payload and can run an animation, swap state, etc. See [Chat triggers](/overlays/chat-triggers). |
 
 ## How labels work
 
@@ -39,7 +39,7 @@ Under the hood, a label is just a variable name (or a template string of variabl
 
 `module.config.json` exposes a `labelPresets` array that maps human-readable preset names to the underlying variable. The UI's variable picker pulls from this list so the streamer doesn't have to memorize variable names.
 
-See [Label & goal presets](/docs/overlays/label-and-goal-presets) for the full preset format.
+See [Label & goal presets](/overlays/label-and-goal-presets) for the full preset format.
 
 ## How goals work
 
@@ -54,7 +54,7 @@ The current value is always a variable from the `*_GOAL` family (`FOLLOWER_GOAL`
 - A display label
 - Optional reset behavior (manual / on stream start / on time-window roll)
 
-See [Label & goal presets](/docs/overlays/label-and-goal-presets).
+See [Label & goal presets](/overlays/label-and-goal-presets).
 
 ## Underscored module convention
 

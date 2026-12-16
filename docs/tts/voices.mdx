@@ -13,7 +13,7 @@ Lumia supports four voice sources. They can be mixed freely; a follow alert uses
 
 The OS speech synthesizer: macOS has Siri voices, Windows has Narrator voices. System voices are always available with no network call. Quality varies by OS and installed language packs.
 
-Voice `id` and `label` values come from your machine. Retrieve the full list at runtime via the [Get Settings](/docs/rest/get-settings) endpoint:
+Voice `id` and `label` values come from your machine. Retrieve the full list at runtime via the [Get Settings](/rest/get-settings) endpoint:
 
 ```bash
 GET http://localhost:39231/api/settings?token=YOUR_TOKEN
@@ -70,8 +70,8 @@ Plugin voices bypass the standard TTS pipeline entirely. The plugin:
 Installing a plugin like ElevenLabs TTS or TTS Monster makes its voices available in the Lumia voice picker for every command and alert. No code change needed: configure the API key in the plugin settings, pick the voice.
 
 See the example plugins:
-- [ElevenLabs TTS](/docs/plugin-sdk/examples/elevenlabs-tts)
-- [TTS Monster](/docs/plugin-sdk/examples/tts-monster)
+- [ElevenLabs TTS](/plugin-sdk/examples/elevenlabs-tts)
+- [TTS Monster](/plugin-sdk/examples/tts-monster)
 
 ## Random voice
 
