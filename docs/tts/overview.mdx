@@ -14,16 +14,16 @@ Lumia has a built-in text-to-speech engine that all parts of the system share: a
 
 ## Sections
 
-- **[Triggering TTS](/docs/tts/triggering)** - every surface that can fire TTS: REST API, chatbot, alerts, Custom JS, plugins.
-- **[Voices](/docs/tts/voices)** - system voices, Lumia cloud voices, marketplace voices, ElevenLabs/TTS Monster plugins.
-- **[Expressive markup](/docs/tts/expressive-markup)** - pause tags, sound tags, paragraph breaks, and punctuation guide.
-- **[Queue and playback](/docs/tts/queue)** - how the TTS queue works, queue lanes, skip, mute, and `waitForTts`.
+- **[Triggering TTS](/tts/triggering)** - every surface that can fire TTS: REST API, chatbot, alerts, Custom JS, plugins.
+- **[Voices](/tts/voices)** - system voices, Lumia cloud voices, marketplace voices, ElevenLabs/TTS Monster plugins.
+- **[Expressive markup](/tts/expressive-markup)** - pause tags, sound tags, paragraph breaks, and punctuation guide.
+- **[Queue and playback](/tts/queue)** - how the TTS queue works, queue lanes, skip, mute, and `waitForTts`.
 
 ## How TTS works
 
 Every TTS request goes through the same pipeline regardless of where it originates:
 
-1. The message is resolved through the [variable system](/docs/variables); `{{username}}`, `{{amount}}`, `{{counter=deaths}}`, etc. are all substituted before speech synthesis.
+1. The message is resolved through the [variable system](/variables); `{{username}}`, `{{amount}}`, `{{counter=deaths}}`, etc. are all substituted before speech synthesis.
 2. The voice is resolved: if the request specifies a voice, that wins; if not, the command's configured default is used; if there's no command-level default, the global TTS voice setting applies.
 3. The resolved message is handed to the TTS engine based on the voice source:
    - **System**: the OS speech synthesizer (no network call, always available).
@@ -46,8 +46,8 @@ Every chatbot command, alert, and automation action has a TTS tab. The fields ar
 
 ## Quick paths
 
-- Just want to fire TTS from code or an external app? → [Triggering TTS](/docs/tts/triggering)
-- Want to pick or add a voice? → [Voices](/docs/tts/voices)
-- Want natural-sounding delivery with pauses and sounds? → [Expressive markup](/docs/tts/expressive-markup)
-- Need to control queue order or skip? → [Queue and playback](/docs/tts/queue)
+- Just want to fire TTS from code or an external app? → [Triggering TTS](/tts/triggering)
+- Want to pick or add a voice? → [Voices](/tts/voices)
+- Want natural-sounding delivery with pauses and sounds? → [Expressive markup](/tts/expressive-markup)
+- Need to control queue order or skip? → [Queue and playback](/tts/queue)
 - Mute all TTS globally? → `{{set_sfx_muted=true}}` in any template, action, or chatbot command

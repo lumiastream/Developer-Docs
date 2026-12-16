@@ -10,7 +10,7 @@ const darkCodeTheme = themes.dracula;
     title: "Lumia Stream Developer Documentation",
     staticDirectories: ["static"],
     tagline: "Connect your app to your stream exactly how you want",
-    url: "https://dev.lumiastream.com",
+    url: "https://docs.lumiastream.com",
     baseUrl: "/",
     onBrokenLinks: "throw",
     onBrokenMarkdownLinks: "warn",
@@ -25,47 +25,21 @@ const darkCodeTheme = themes.dracula;
         "@docusaurus/plugin-client-redirects",
         {
           redirects: [
-            {
-              to: "/docs/chatbot",
-              from: ["/docs/chatbot/mod-management"],
-            },
-            {
-              to: "/docs/plugin-sdk/ai-assistants",
-              from: ["/docs/plugin-sdk/lumia-plugin-gpt"],
-            },
-            {
-              to: "/docs/variables",
-              from: ["/variables"],
-            },
-            {
-              to: "/docs/custom-code/what-is-custom-javascript",
-              from: ["/custom-code", "/docs/custom-code"],
-            },
-            {
-              to: "/docs/custom-overlays/custom-overlays-documentation",
-              from: ["/custom-overlays", "/docs/custom-overlays"],
-            },
-            {
-              to: "/docs/mcp/setup",
-              from: ["/mcp", "/docs/mcp"],
-            },
-            {
-              to: "/docs/rest/quickstart",
-              from: ["/rest", "/docs/rest", "/docs/rest/clone-the-repo"],
-            },
-            {
-              to: "/docs/rest/next-steps",
-              from: ["/docs/rest/congratulations"],
-            },
-            {
-              to: "/docs/websockets/quickstart",
-              from: ["/websockets", "/docs/websockets", "/docs/websockets/clone-the-repo"],
-            },
-            {
-              to: "/docs/websockets/next-steps",
-              from: ["/docs/websockets/congratulations"],
-            },
+            { to: "/intro", from: ["/docs", "/docs/intro"] },
+            { to: "/chatbot", from: ["/chatbot/mod-management"] },
+            { to: "/plugin-sdk/ai-assistants", from: ["/plugin-sdk/lumia-plugin-gpt"] },
+            { to: "/custom-code/what-is-custom-javascript", from: ["/custom-code"] },
+            { to: "/custom-overlays/custom-overlays-documentation", from: ["/custom-overlays"] },
+            { to: "/mcp/setup", from: ["/mcp"] },
+            { to: "/rest/quickstart", from: ["/rest", "/rest/clone-the-repo"] },
+            { to: "/rest/next-steps", from: ["/rest/congratulations"] },
+            { to: "/websockets/quickstart", from: ["/websockets", "/websockets/clone-the-repo"] },
+            { to: "/websockets/next-steps", from: ["/websockets/congratulations"] },
           ],
+          createRedirects(existingPath) {
+            if (["/", "/intro", "/404.html"].includes(existingPath)) return undefined;
+            return [`/docs${existingPath}`];
+          },
         },
       ],
       [
@@ -83,6 +57,7 @@ const darkCodeTheme = themes.dracula;
         /** @type {import('@docusaurus/preset-classic').Options} */
         ({
           docs: {
+            routeBasePath: "/",
             sidebarPath: require.resolve("./sidebars.js"),
             editUrl: "https://github.com/lumiastream/Developer-Docs",
           },
@@ -112,55 +87,55 @@ const darkCodeTheme = themes.dracula;
           },
           items: [
             {
-              to: "/docs/intro",
+              to: "/intro",
               position: "left",
               label: "API Docs",
               activeBaseRegex: "docs/(intro)?$",
             },
             {
-              to: "/docs/mcp/setup",
+              to: "/mcp/setup",
               position: "left",
               label: "MCP",
               activeBasePath: "docs/mcp",
             },
             {
-              to: "/docs/variables",
+              to: "/variables",
               position: "left",
               label: "Variables",
               activeBaseRegex: "docs/(variables)?$",
             },
             {
-              to: "/docs/chatbot",
+              to: "/chatbot",
               label: "Chatbot Commands",
               position: "left",
               activeBasePath: "docs/chatbot",
             },
             {
-              to: "/docs/alerts",
+              to: "/alerts",
               label: "Alerts",
               position: "left",
               activeBasePath: "docs/alerts",
             },
             {
-              to: "/docs/tts",
+              to: "/tts",
               label: "TTS",
               position: "left",
               activeBasePath: "docs/tts",
             },
             {
-              to: "/docs/custom-code/what-is-custom-javascript",
+              to: "/custom-code/what-is-custom-javascript",
               label: "Custom code",
               position: "left",
               activeBasePath: "docs/custom-code",
             },
             {
-              to: "/docs/custom-overlays/custom-overlays-documentation",
+              to: "/custom-overlays/custom-overlays-documentation",
               label: "Custom overlays",
               position: "left",
               activeBasePath: "docs/custom-overlays",
             },
             {
-              to: "/docs/plugin-sdk/overview",
+              to: "/plugin-sdk/overview",
               label: "Plugin SDK",
               position: "left",
               activeBasePath: "docs/plugin-sdk",
@@ -180,19 +155,19 @@ const darkCodeTheme = themes.dracula;
               items: [
                 {
                   label: "Intro",
-                  to: "/docs/intro",
+                  to: "/intro",
                 },
                 {
                   label: "Rest",
-                  to: "/docs/rest/quickstart",
+                  to: "/rest/quickstart",
                 },
                 {
                   label: "Websockets",
-                  to: "/docs/websockets/quickstart",
+                  to: "/websockets/quickstart",
                 },
                 {
                   label: "MCP",
-                  to: "/docs/mcp/setup",
+                  to: "/mcp/setup",
                 },
               ],
             },

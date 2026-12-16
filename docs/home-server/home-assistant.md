@@ -11,7 +11,7 @@ keywords:
 
 # Lumia Stream for Home Assistant
 
-The Lumia Stream integration adds Lumia to [Home Assistant](https://www.home-assistant.io) as a device. It works with desktop Lumia and with [Lumia in Docker](/docs/home-server/docker).
+The Lumia Stream integration adds Lumia to [Home Assistant](https://www.home-assistant.io) as a device. It works with desktop Lumia and with [Lumia in Docker](/home-server/docker).
 
 This is a different direction from Lumia's built-in Home Assistant connection, which lets Lumia control your Home Assistant lights and devices. This integration lets Home Assistant react to your stream.
 

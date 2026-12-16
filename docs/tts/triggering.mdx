@@ -37,9 +37,9 @@ With a specific voice and volume:
 }
 ```
 
-`voice` matches either the voice's `id` or `label` from the [voices list](/docs/tts/voices). `volume` is 0–100 and applies on Windows only.
+`voice` matches either the voice's `id` or `label` from the [voices list](/tts/voices). `volume` is 0–100 and applies on Windows only.
 
-See [Get a token](/docs/get-a-token) if you don't have a token yet.
+See [Get a token](/get-a-token) if you don't have a token yet.
 
 ## Chatbot commands
 
@@ -106,7 +106,7 @@ await this.lumia.tts({
 });
 ```
 
-For plugins that generate their own audio (ElevenLabs, TTS Monster, etc.), use `this.lumia.playAudio()` instead; those plugins intercept the normal TTS pipeline and produce audio bytes directly. See the [ElevenLabs TTS example](/docs/plugin-sdk/examples/elevenlabs-tts) for the full pattern.
+For plugins that generate their own audio (ElevenLabs, TTS Monster, etc.), use `this.lumia.playAudio()` instead; those plugins intercept the normal TTS pipeline and produce audio bytes directly. See the [ElevenLabs TTS example](/plugin-sdk/examples/elevenlabs-tts) for the full pattern.
 
 ## Muting TTS
 

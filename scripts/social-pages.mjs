@@ -1,9 +1,9 @@
-export const siteUrl = "https://dev.lumiastream.com";
+export const siteUrl = "https://docs.lumiastream.com";
 
 export const socialPages = [
   {
     id: "developer-docs",
-    route: "/docs/intro",
+    route: "/intro",
     title: "Lumia Stream Developer Docs",
     imageTitle: "Developer Docs",
     description: "Build integrations, overlays, plugins, alerts, and stream automation for Lumia Stream.",
@@ -12,7 +12,7 @@ export const socialPages = [
   },
   {
     id: "mcp-server",
-    route: "/docs/mcp/setup",
+    route: "/mcp/setup",
     title: "Lumia Stream MCP Server",
     imageTitle: "MCP Server",
     description:
@@ -22,7 +22,7 @@ export const socialPages = [
   },
   {
     id: "variables",
-    route: "/docs/variables",
+    route: "/variables",
     title: "Variables & Templating",
     imageTitle: "Variables",
     description: "Use Lumia template variables and functions to render live stream data in chat, alerts, overlays, TTS, and commands.",
@@ -31,7 +31,7 @@ export const socialPages = [
   },
   {
     id: "chatbot-commands",
-    route: "/docs/chatbot",
+    route: "/chatbot",
     title: "Chatbot Commands",
     imageTitle: "Chatbot Commands",
     description: "Create and customize Lumia chatbot commands for chat responses, moderation, games, TTS, lights, and stream actions.",
@@ -40,7 +40,7 @@ export const socialPages = [
   },
   {
     id: "overlays",
-    route: "/docs/overlays",
+    route: "/overlays",
     title: "Overlays",
     imageTitle: "Overlays",
     description: "Build stream overlays that react to Lumia variables, alerts, chat triggers, labels, goals, and live event data.",
@@ -49,7 +49,7 @@ export const socialPages = [
   },
   {
     id: "alerts",
-    route: "/docs/alerts/",
+    route: "/alerts/",
     title: "Alerts",
     imageTitle: "Alerts",
     description: "Explore every Lumia alert by platform, with payload examples and template variables for stream automation.",
@@ -58,7 +58,7 @@ export const socialPages = [
   },
   {
     id: "tts",
-    route: "/docs/tts",
+    route: "/tts",
     title: "TTS",
     imageTitle: "TTS",
     description: "Trigger Lumia text-to-speech from alerts, chatbot commands, REST calls, WebSockets, custom code, and plugins.",
@@ -67,7 +67,7 @@ export const socialPages = [
   },
   {
     id: "rest-api",
-    route: "/docs/rest/quickstart",
+    route: "/rest/quickstart",
     title: "REST API",
     imageTitle: "REST API",
     description: "Control Lumia Stream from apps, games, and scripts with local HTTP endpoints for commands, alerts, colors, TTS, and overlays.",
@@ -76,7 +76,7 @@ export const socialPages = [
   },
   {
     id: "websocket-api",
-    route: "/docs/websockets/quickstart",
+    route: "/websockets/quickstart",
     title: "WebSocket API",
     imageTitle: "WebSocket API",
     description: "Listen to live Lumia chat, alert, command, and stream-state events over WebSockets, or send API commands through the socket.",
@@ -85,7 +85,7 @@ export const socialPages = [
   },
   {
     id: "custom-javascript",
-    route: "/docs/custom-code/what-is-custom-javascript",
+    route: "/custom-code/what-is-custom-javascript",
     title: "Custom JavaScript",
     imageTitle: "Custom JavaScript",
     description: "Extend Lumia Stream commands and alerts with JavaScript actions, helper functions, custom logic, and shared state.",
@@ -94,7 +94,7 @@ export const socialPages = [
   },
   {
     id: "custom-overlays",
-    route: "/docs/custom-overlays/custom-overlays-documentation",
+    route: "/custom-overlays/custom-overlays-documentation",
     title: "Custom Overlays",
     imageTitle: "Custom Overlays",
     description: "Create custom Lumia browser-source overlays with JavaScript, typed overlay APIs, live events, and reusable examples.",
@@ -103,7 +103,7 @@ export const socialPages = [
   },
   {
     id: "plugin-sdk",
-    route: "/docs/plugin-sdk/overview",
+    route: "/plugin-sdk/overview",
     title: "Plugin SDK",
     imageTitle: "Plugin SDK",
     description: "Build Lumia Stream marketplace plugins with manifests, settings, actions, events, overlays, TTS, lights, and integrations.",

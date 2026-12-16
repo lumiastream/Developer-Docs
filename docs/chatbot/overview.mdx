@@ -16,10 +16,10 @@ This section is the reference for everything chatbot-related.
 
 ## Sections in this section
 
-- **[Default commands](/docs/chatbot/default-commands)** - the 60+ shipped defaults grouped by category.
-- **[Games](/docs/chatbot/games)** - Roulette, Duel, Slots, Bet, Bingo, Votekick.
-- **[Song control](/docs/chatbot/song-control)** - Spotify integration with queue, voteskip, wrongsong.
-- **[Chat moderation commands](/docs/chatbot/chat-moderation)** - `!permit`, `!nuke`, `!nukeusername`, `!lockdown`, `!unlock`: syntax, options, and customisation.
+- **[Default commands](/chatbot/default-commands)** - the 60+ shipped defaults grouped by category.
+- **[Games](/chatbot/games)** - Roulette, Duel, Slots, Bet, Bingo, Votekick.
+- **[Song control](/chatbot/song-control)** - Spotify integration with queue, voteskip, wrongsong.
+- **[Chat moderation commands](/chatbot/chat-moderation)** - `!permit`, `!nuke`, `!nukeusername`, `!lockdown`, `!unlock`: syntax, options, and customisation.
 
 ## Anatomy of a command
 
@@ -65,7 +65,7 @@ In the LumiaStream UI: Home → Commands → Chatbot Commands → Add. You get:
 - A user-level picker
 - A cooldown picker
 
-The response template can use any variable function from the [variable functions reference](/docs/variable-functions). The most common patterns:
+The response template can use any variable function from the [variable functions reference](/variable-functions). The most common patterns:
 
 ```text
 !cracked   → {{coalesce={{message}},{{username}}}} is {{random=1-100}}% cracked.

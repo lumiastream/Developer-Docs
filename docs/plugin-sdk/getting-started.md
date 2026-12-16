@@ -468,7 +468,7 @@ Use `extraSettings` for overlay payload values. Use `dynamic` only when you need
 
 Keep global variables focused on durable state. Avoid writing request/action-specific data as globals; pass action outputs via `acceptedVariables` / `newlyPassedVariables` and alert payloads via `extraSettings` so plugin variables do not become overloaded.
 
-Overlay docs: https://dev.lumiastream.com/docs/custom-overlays/custom-overlays-documentation  
+Overlay docs: https://docs.lumiastream.com/custom-overlays/custom-overlays-documentation  
 Overlay assistant: the **AI Assistant** button in the custom overlay editor
 
 ## Common Patterns

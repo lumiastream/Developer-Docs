@@ -10,7 +10,7 @@ image: /img/social/alerts.png
 
 Lumia emits one alert per recognised event from every connected integration. Each alert carries a default message template, a typed payload, and a list of template variables you can use in alert text or read directly from `Overlay.on('alert', (data) => …)`.
 
-Browse by platform below, or open the [Alert Explorer](/docs/display-variables#alert-explorer) for a live, searchable preview.
+Browse by platform below, or open the [Alert Explorer](/display-variables#alert-explorer) for a live, searchable preview.
 
 | Platform | Alerts |
 | --- | --- |

@@ -424,7 +424,7 @@ export const AlertExplorer = ({ platform, alerts }) => {
         <code>Overlay.on('alert')</code> receives. Template alert variables map to the same keys inside{" "}
         <code>data.extraSettings</code>.{" "}
         For the full alert event type, see{" "}
-        <Link to="/docs/custom-overlays/types#alertevent">Overlay Type Definitions</Link>.
+        <Link to="/custom-overlays/types#alertevent">Overlay Type Definitions</Link>.
       </p>
       <label style={{ display: "block", fontWeight: 600, marginBottom: "0.5rem" }}>
         Search alerts on {titleCase(platform)}

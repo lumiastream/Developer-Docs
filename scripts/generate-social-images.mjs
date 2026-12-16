@@ -51,7 +51,7 @@ function template(page) {
   const descriptionLines = wrapText(page.description);
   const codeLines = page.code.slice(0, 4);
   const fontSize = titleSize(page.imageTitle);
-  const urlText = `dev.lumiastream.com${page.route}`;
+  const urlText = `docs.lumiastream.com${page.route}`;
 
   return `<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
