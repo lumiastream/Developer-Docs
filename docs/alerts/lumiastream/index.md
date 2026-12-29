@@ -7,7 +7,7 @@ description: Every alert Lumia emits for Lumia.
 
 # Lumia alerts
 
-21 alerts available. Each page documents the message template, payload fields, and example scenarios.
+22 alerts available. Each page documents the message template, payload fields, and example scenarios.
 
 | Alert | Description |
 | --- | --- |
@@ -20,6 +20,7 @@ description: Every alert Lumia emits for Lumia.
 | [Raffle Start](./raffle-start.mdx) | `{{raffle_title}}` started! Type `{{raffle_entry_command}}` to enter |
 | [Raffle Stop](./raffle-stop.mdx) | `{{raffle_title}}` has stopped! Winners will be drawn soon |
 | [Raffle Winner](./raffle-winner.mdx) | Congratulations `{{raffle_winner}}` for being selected in this raffle! |
+| [Referral](./referral.mdx) | Referral payment with the code `{{referral_code}}` |
 | [Roulette Winner](./roulette-winner.mdx) | Congratulations `{{username}}`! The ball landed on `{{ball_position}}`. You win `{{outcome_amount}}` `{{loyalty_currency_name}}`! Well played! 🎉 |
 | [Slots Winner](./slots-winner.mdx) | Congratulations `{{username}}`! you rolled `{{slots_combo}}` and won `{{outcome_amount}}` `{{loyalty_currency_name}}`. 🎉 |
 | [Spinwheel Winner](./spinwheel-winner.mdx) | Congratulations `{{spinwheel_winner}}` for winning `{{spinwheel_item}}`! |

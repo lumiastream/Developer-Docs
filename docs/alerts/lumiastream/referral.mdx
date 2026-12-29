@@ -1,0 +1,74 @@
+---
+sidebar_position: 10
+id: alert-lumiastream-referral
+title: Referral
+description: "Referral payment with the code {{referral_code}}"
+---
+
+# Referral
+
+- **Alert key:** `lumiastream-referral`
+- **Source:** Lumia
+- **Event list label:** Referral
+
+## Default message template
+
+```text
+New Lumia Stream referral with the code {{referral_code}}!
+```
+
+## Template variables
+
+Use any of these in alert text, TTS, or chat templates. The same names appear under `data.extraSettings.*` when you subscribe via `Overlay.on('alert')`.
+
+| Template variable | Overlay payload field | Description |
+| --- | --- | --- |
+| `{{referral_code}}` | `data.extraSettings.referral_code` | No description available yet. |
+| `{{payment_type}}` | `data.extraSettings.payment_type` | No description available yet. |
+
+## Example payloads
+
+Each scenario below mirrors what Lumia emits in `Overlay.on('alert', (data) => …)`.
+
+### First payment
+
+```json
+{
+  "alert": "lumiastream-referral",
+  "dynamic": {
+    "value": "first"
+  },
+  "extraSettings": {
+    "referral_code": "lumiastream",
+    "payment_type": "first"
+  }
+}
+```
+
+### Recurring payment
+
+```json
+{
+  "alert": "lumiastream-referral",
+  "dynamic": {
+    "value": "recurring"
+  },
+  "extraSettings": {
+    "referral_code": "lumiastream",
+    "payment_type": "recurring"
+  }
+}
+```
+
+## Variation conditions
+
+Dimensions you can branch on when configuring alert variations:
+
+- `RANDOM`
+- `EQUAL_SELECTION` - Payment is equal to
+- `EQUAL_VARIABLE`
+
+## Related
+
+- [Alert Explorer](/display-variables#alert-explorer) - live preview of every alert
+- [Overlay Type Definitions](/custom-overlays/types#alertevent) - full `AlertEvent` TypeScript type
