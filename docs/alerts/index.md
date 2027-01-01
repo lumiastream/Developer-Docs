@@ -19,7 +19,7 @@ Browse by platform below, or open the [Alert Explorer](/display-variables#alert-
 | [Kick](./kick/index.md) | 16 |
 | [Facebook](./facebook/index.md) | 11 |
 | [TikTok](./tiktok/index.md) | 20 |
-| [Lumia](./lumiastream/index.md) | 21 |
+| [Lumia](./lumiastream/index.md) | 22 |
 | [Streamlabs](./streamlabs/index.md) | 5 |
 | [StreamElements](./streamelements/index.md) | 1 |
 | [Ko-fi](./kofi/index.md) | 4 |
